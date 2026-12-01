@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Emergingtravel is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/emergingtravel
+Emerging Travel Group is a global travel technology company operating multiple brands such as RateHawk, ZenHotels, and Roundtrip. Founded in 2010, it serves travel agents, hoteliers, corporate clients, and individual travelers across more than 220 source markets. With over 3,900 employees worldwide, the company provides booking platforms, hotel reservations, and corporate travel management solutions, aiming to simplify travel and expand accessibility for all users.
+
+**Areas:** Travel · Technology · Booking · B2B · B2C
+
+## Emergingtravel on APIs.io
+
+Everything profiled for Emergingtravel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/emergingtravel/](https://apis.io/providers/emergingtravel/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Emergingtravel API](https://apis.io/apis/emergingtravel/emergingtravel-api/) — Emergingtravel API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Emergingtravel Webhooks](https://apis.io/asyncapis/emergingtravel/emergingtravel-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiB2BV3GeneralContractDataInfoResponse2](https://apis.io/schemas/emergingtravel/emergingtravel-get-api-b2-bv3-general-contract-data-info-response2/)
+- [GetApiB2BV3OverviewResponse2](https://apis.io/schemas/emergingtravel/emergingtravel-get-api-b2-bv3-overview-response2/)
+- [GetApiB2BV3ProfilesListResponse2](https://apis.io/schemas/emergingtravel/emergingtravel-get-api-b2-bv3-profiles-list-response2/)
+- [PostApiB2BV3HotelOrderBookingFinishRequest2](https://apis.io/schemas/emergingtravel/emergingtravel-post-api-b2-bv3-hotel-order-booking-finish-request2/)
+- [PostApiB2BV3SearchHotelsortResponse2](https://apis.io/schemas/emergingtravel/emergingtravel-post-api-b2-bv3-search-hotelsort-response2/)
+- [PostApiB2BV3SearchSerpRegionRequest2](https://apis.io/schemas/emergingtravel/emergingtravel-post-api-b2-bv3-search-serp-region-request2/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Emergingtravel Context](https://apis.io/jsonld/emergingtravel/emergingtravel-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Emergingtravel API Rules](https://apis.io/rules/emergingtravel/emergingtravel-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Emergingtravel Authentication](https://apis.io/security/emergingtravel/emergingtravel-authentication/)
+- [Emergingtravel Domain Security](https://apis.io/security/emergingtravel/emergingtravel-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.emergingtravel.com)
+- [Documentation](https://docs.emergingtravel.com/)
+- [Changelog](https://docs.emergingtravel.com/docs/changelog/)
+- [Blog](https://blog.emergingtravel.com/)
+- [Terms of service](https://www.emergingtravel.com/legal/site/terms-of-use)
+- [Privacy policy](https://www.emergingtravel.com/legal/site/privacy-notice)
+- [GitHub](https://github.com/EmergingTravel)
+
+## API Evangelist rating
+
+**Kin Score 44.2** — developing · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 57.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 17.0 |
+
+**Agent readiness 22.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/emergingtravel/](https://apis.io/providers/emergingtravel/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Emergingtravel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/emergingtravel/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
